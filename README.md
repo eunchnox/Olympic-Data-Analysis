@@ -62,10 +62,10 @@ The notebook creates charts to help show these comparisons. The results should b
 
 After running the notebook, add your actual results here:
 
-- Average age in the Summer and Winter Olympics: 
-<img src="images/graph 1.png" width="200"/>
-- Number of sports in the Summer and Winter Olympics: 
-<img src="images/graph 2.png" width="200"/>
+-Average age in the Summer and Winter Olympics: 
+<img src="images/graph 1.png" width="400"/>
+-Number of sports in the Summer and Winter Olympics: 
+<img src="images/graph 2.png" width="400"/>
 
 The charts and calculated values in the notebook can be used to describe the main differences. I will write my conclusion after checking the output.
 
