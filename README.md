@@ -108,7 +108,8 @@ I learned how to read a CSV file, select columns, group data by category, calcul
 ### 8. Project Demo Video
 
 Watch my project demonstration here:
-[Watch my project demonstration](video/olympic_project_recording)
+
+[`project demonstration`](video/olympics_project_recording.mp4)
 
 
 ### 9. My Colab Notebook
