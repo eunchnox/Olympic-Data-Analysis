@@ -1,8 +1,8 @@
-# 🏅 Jean's Python Learning Portfolio
+# 🏅 龔筱惠's Python Learning Portfolio
 
 **Freshman | Bioscience and Biotechnology Student | Python Beginner**
 
-Hello! I am Jean. I am a first-year Bioscience and Biotechnology student. I am interested in learning how Python can help us explore and understand real-world data.
+Hello! I am 龔筱惠. I am a first-year Bioscience and Biotechnology student. I am interested in learning how Python can help us explore and understand real-world data.
 
 ---
 
@@ -105,15 +105,17 @@ I used generative AI as a learning assistant to help me plan the analysis, under
 
 I learned how to read a CSV file, select columns, group data by category, calculate averages, count unique values, and create charts with Python.
 
----
+### 8. Project Demo Video
 
-## 📓 My Colab Notebook
+Watch my project demonstration here:
+[Watch my project demonstration](video/olympic_project_recording)
+
+
+### 9. My Colab Notebook
 
 The notebook for this project is available here:
 
 [`notebook/olympic_data_story.ipynb`](notebook/olympic_data_story.ipynb)
-
-Upload the notebook to GitHub and add a public **Open in Colab** link here if required.
 
 ---
 
